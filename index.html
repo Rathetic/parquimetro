@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de Parquímetro</title>
+  <link rel="stylesheet" href="stylus.css">
+</head>
+<body>
+  <header>
+    <h1>Parquímetro</h1>
+  </header>
+  <main>
+    <section id="simulador">
+      <h2>Insira o valor</h2>
+      <form id="parquimetroForm">
+        <label for="valor">Valor (R$):</label>
+        <input type="number" id="valor" name="valor" step="0.01" required>
+        <button type="submit">Calcular</button>
+      </form>
+      <p id="resultado"></p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2023 Simulador de Parquímetro</p>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>
